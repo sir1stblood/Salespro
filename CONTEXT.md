@@ -1,6 +1,6 @@
 
 # Salespro
-(অ্যাপ কী করে, এক লাইনে লিখুন)
+(ব্যাসায়ের হিসাব রাখে )
 
 ## প্রযুক্তি
 - Kotlin + Gradle (Kotlin DSL, version catalog: libs.*)
@@ -25,5 +25,5 @@ app/src/main/res/layout/ : XML layout
 ## বিল্ড
 ./gradlew assembleDebug
 
-## পরের কাজ
+## পরের কাজ আরও কিছু ফিচার যুক্ত হবে
 - ...
